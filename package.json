@@ -1,0 +1,21 @@
+{
+  "name": "tradeiq-app",
+  "version": "1.0.0",
+  "description": "TradeIQ - Intelligent Stock Analytics Desktop App with AI-powered predictions",
+  "main": "frontend/main.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "start": "electron frontend/main.js",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install"
+  },
+  "keywords": ["electron", "react", "stock", "portfolio"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+
